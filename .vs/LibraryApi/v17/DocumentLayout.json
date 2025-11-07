@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|c:\\users\\alpha finsoft\\downloads\\telegram desktop\\libraryapi\\libraryapi\\libraryapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|c:\\users\\alpha finsoft\\downloads\\telegram desktop\\libraryapi\\libraryapi\\libraryapi\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|c:\\users\\alpha finsoft\\downloads\\telegram desktop\\libraryapi\\libraryapi\\libraryapi\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|c:\\users\\alpha finsoft\\downloads\\telegram desktop\\libraryapi\\libraryapi\\libraryapi\\controllers\\bookscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\bookscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|c:\\users\\alpha finsoft\\downloads\\telegram desktop\\libraryapi\\libraryapi\\libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|c:\\users\\alpha finsoft\\downloads\\telegram desktop\\libraryapi\\libraryapi\\libraryapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "LibraryApi\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:13:52.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\MembersController.cs",
+              "ToolTip": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "LibraryApi\\Controllers\\MembersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:13:46.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BorrowController.cs",
+              "DocumentMoniker": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\BorrowController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\BorrowController.cs",
+              "ToolTip": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\BorrowController.cs",
+              "RelativeToolTip": "LibraryApi\\Controllers\\BorrowController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:13:37.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BooksControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\BooksControllerTests.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\BooksControllerTests.cs",
+              "ToolTip": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\BooksControllerTests.cs",
+              "RelativeToolTip": "LibraryApi\\Controllers\\BooksControllerTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:13:25.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "LibraryApi\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:12:44.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Alpha FinSoft\\Downloads\\Telegram Desktop\\LibraryApi\\LibraryApi\\LibraryApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LibraryApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:10:02.13Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
